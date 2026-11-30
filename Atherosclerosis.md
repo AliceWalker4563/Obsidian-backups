@@ -1,0 +1,35 @@
+Cardiovascular disease is the leading cause of death in the world. Every year it is estimated to cause around eighteen million deaths, about a third of all deaths worldwide. Almost nine million of those is caused by ischemic heart disease, in which blood flow to the heart is reduced or blocked. In fact, the atherosclerotic forms of cardiovascular disease, which include coronary heart disease and stroke, account for roughly eighty-five percent of all cardiovascular deaths. 
+
+So, behind most of the deaths lies a single underlying disease: atherosclerosis.
+
+It is a long-term disease of the arteries, the blood vessels that carry oxygen-rich blood from the heart to the rest of the body. Over many years, cholesterol, fat, immune cells, and scar-like tissue build up inside the artery wall and form patches called plaques. As these plaques grow, the arteries become narrower and stiffer, and blood has a harder time getting through. The disease can affect arteries anywhere in the body, including those of the heart, brain, neck, kidneys, and legs. It is the underlying cause of most heart attacks and most strokes caused by blocked blood flow.
+
+Several things raise the risk. The most important are high LDL cholesterol, high blood pressure, smoking, and diabetes. Obesity, physical inactivity, an unhealthy diet, chronic kidney disease, older age, and a family history of early heart disease also contribute. Some people inherit unusually high levels of cholesterol which raises risk regardless of lifestyle.
+
+Atherosclerosis is often described as a clogging of the arteries, as if fat were simply building up inside a pipe. In reality, it is a slow, active process driven by the immune system.
+
+It begins at the inner lining of the artery, a thin layer of cells called the endothelium. When this lining is damaged by high blood pressure, smoking, diabetes, or high cholesterol, it stops working properly. A healthy lining produces nitric oxide, a molecule that relaxes the vessel and keeps inflammation in check. A damaged lining produces less of it, becomes leakier, and starts displaying sticky molecules that catch passing white blood cells.
+
+Through this leaky barrier, particles of low-density lipoprotein, or LDL, the so-called bad cholesterol, slip into the artery wall. Once inside, they become trapped and are gradually altered by oxidation. The body no longer treats this altered LDL as harmless cargo. It sees it as a danger signal.
+
+In response, the lining releases chemical messengers that call in immune cells. Monocytes, a type of white blood cell, attach to the artery wall, squeeze through, and transform into macrophages. These macrophages begin eating the altered cholesterol, and they don't stop. They swell with fat and turn into what are called foam cells. A cluster of foam cells forms the first visible lesion.
+
+From here, inflammation feeds on itself. The immune cells in the wall release signaling molecules that keep the area inflamed and attract more cells. Cholesterol crystals form inside the lesion and can set off further inflammation, so the cycle sustains itself.
+
+The artery tries to contain the damage. Smooth muscle cells from deeper in the wall move inward and multiply, producing collagen that forms a fibrous cap over the fatty core. In a stable plaque, this cap acts like a protective seal between the lesion and the flowing blood.
+
+Meanwhile, the core grows more dangerous. Foam cells die, and the cleanup system that should remove them fails. Dead cells, cholesterol crystals, and debris pile up, forming a soft, toxic center called the necrotic core. Calcium is deposited as well, which stiffens the vessel. For a long time, the artery compensates by expanding outward, so blood flow stays normal and the person feels nothing.
+
+That is why atherosclerosis is so often silent. Many people have no symptoms for decades. When symptoms do appear, they depend on which arteries are affected. Narrowing in the heart's arteries can cause angina, a pressure or tightness in the chest that appears with exertion and fades with rest, along with shortness of breath and unusual tiredness. Narrowing in the arteries to the brain can cause brief episodes of weakness, speech trouble, or vision loss, sometimes called mini-strokes. In the legs, it can cause cramping pain while walking that eases with rest, along with cold feet and sores that heal slowly. In the kidneys, it can lead to high blood pressure and declining kidney function.
+
+The most dangerous moment comes when a plaque ruptures. Inflammatory cells release enzymes that break down collagen and thin the fibrous cap, while the smooth muscle cells that maintain it die off. When a weakened cap finally tears, the contents of the core are exposed to the blood. Platelets rush in, the clotting system activates, and a clot can form within minutes. If it blocks the artery, the result is a heart attack or a stroke. 
+
+Making a diagnosis of atherosclerosis includes symptoms and family history, blood pressure and pulses, and listening over the arteries for the whooshing sound that narrowing can cause. Blood tests measure cholesterol, blood sugar, and kidney function. An ultrasound can show plaques in the neck arteries. A special CT scan can measure the amount of calcium in the heart's arteries, which is a good marker of how much plaque is present. 
+
+Treatment has several layers. The foundation is lifestyle. That means quitting smoking, eating a diet rich in vegetables, fruit, whole grains, legumes, fish, and olive oil, with less saturated fat, processed food, and salt, getting regular physical activity, ideally at least a hundred and fifty minutes of moderate exercise a week.
+
+Medication comes next. Statins are the most widely used drugs. They lower LDL cholesterol and also help stabilize plaques. When statins are not enough, doctors can add other medicines, such as ezetimibe, bempedoic acid, or injectable drugs such as GLP that dramatically lower LDL. Blood pressure medications, diabetes control, and, for people who already have established disease, antiplatelet drugs that make clots less likely, all lower the risk of a heart attack or stroke. Intensive cholesterol lowering can stabilize plaques and, in some people, even slightly shrink them.
+
+When an artery is severely narrowed, procedures can restore blood flow. In angioplasty, a tiny balloon is inflated inside the artery, and a small mesh tube called a stent is often left in place to hold it open. Narrowed neck arteries can be cleaned out surgically in a procedure called carotid endarterectomy. These procedures relieve a blockage, but they do not cure the underlying disease, so medication and lifestyle changes must continue.
+
+Atherosclerosis is largely preventable and highly treatable. Everyone should know their blood pressure, cholesterol, and blood sugar, don't smoke, stay active, and eat well to slow down the process or prevent it. Starting early matters most, because the disease builds over a lifetime. 
