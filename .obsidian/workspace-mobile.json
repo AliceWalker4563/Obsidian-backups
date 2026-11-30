@@ -4,11 +4,11 @@
     "type": "split",
     "children": [
       {
-        "id": "6cb54b1cae393b87",
+        "id": "873f222ca19f228b",
         "type": "tabs",
         "children": [
           {
-            "id": "d7933eaeac8dcc72",
+            "id": "7f0faf89f47aceb0",
             "type": "leaf",
             "state": {
               "type": "markdown",
@@ -19,26 +19,146 @@
                 "backlinks": false
               },
               "icon": "lucide-file",
-              "title": "Инициация транскрипции прокариот"
+              "title": "Гольджи и лизосомы"
             }
           },
           {
-            "id": "2f6f078fda652c7b",
+            "id": "309a6ecfbd92ddf9",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Элонгация и терминация транскрипции прокариот.md",
+                "file": "GENETICS/Labs/1. Дрозофила как объект генетики.md",
                 "mode": "preview",
                 "source": false,
                 "backlinks": false
               },
               "icon": "lucide-file",
-              "title": "Элонгация и терминация транскрипции прокариот"
+              "title": "1. Дрозофила как объект генетики"
+            }
+          },
+          {
+            "id": "ecf0cca955b08cb1",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "NEUROBIOLOGY/Органоиды/V Гольджи и лизосомы.md",
+                "mode": "preview",
+                "source": false,
+                "backlinks": false
+              },
+              "icon": "lucide-file",
+              "title": "V Гольджи и лизосомы"
+            }
+          },
+          {
+            "id": "fc05577a65c0d243",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "NEUROBIOLOGY/Органоиды/VVV Промежуточные филаменты.md",
+                "mode": "preview",
+                "source": false,
+                "backlinks": false
+              },
+              "icon": "lucide-file",
+              "title": "VVV Промежуточные филаменты"
+            }
+          },
+          {
+            "id": "a4a9a5392db72510",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "NEUROBIOLOGY/Органоиды/Митохондрии.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": false
+              },
+              "icon": "lucide-file",
+              "title": "Митохондрии"
+            }
+          },
+          {
+            "id": "9b2b85b5b351719e",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "NEUROBIOLOGY/Органоиды/V Гольджи и лизосомы.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": false
+              },
+              "icon": "lucide-file",
+              "title": "V Гольджи и лизосомы"
+            }
+          },
+          {
+            "id": "6d4ffe3c82dc9a1a",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "NEUROBIOLOGY/Органоиды/V Гольджи и лизосомы.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": false
+              },
+              "icon": "lucide-file",
+              "title": "V Гольджи и лизосомы"
+            }
+          },
+          {
+            "id": "eb2494baacb26f62",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "NEUROBIOLOGY/Органоиды/V Гольджи и лизосомы.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": false
+              },
+              "icon": "lucide-file",
+              "title": "V Гольджи и лизосомы"
+            }
+          },
+          {
+            "id": "b235598f2d6f0d8f",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "NEUROBIOLOGY/Органоиды/V Гольджи и лизосомы.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": false
+              },
+              "icon": "lucide-file",
+              "title": "V Гольджи и лизосомы"
+            }
+          },
+          {
+            "id": "81c089643d044aec",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "staff-only/pages/homepage.md",
+                "mode": "preview",
+                "source": false,
+                "backlinks": false
+              },
+              "icon": "lucide-file",
+              "title": "homepage"
             }
           }
         ],
-        "currentTab": 1
+        "currentTab": 9
       }
     ],
     "direction": "vertical"
@@ -162,44 +282,49 @@
       "widgets:Add widget": false
     }
   },
-  "active": "2f6f078fda652c7b",
+  "active": "81c089643d044aec",
   "lastOpenFiles": [
-    "Инициация транскрипции прокариот.md",
+    "NEUROBIOLOGY/Органоиды/V Гольджи и лизосомы.md",
+    "staff-only/еvents/11.12.2026.md",
     "staff-only/pages/homepage.md",
-    "Untitled 1.md",
-    "BIOPHYSICS/planned-bph.md",
-    "MOLECULAR BIOLOGY/planned-mb-det.md",
-    "MOLECULAR BIOLOGY/colloq/17. Репликация эукариот.md",
-    "MOLECULAR BIOLOGY/colloq/8. РНК.md",
-    "MOLECULAR BIOLOGY/colloq/19. Теломеры.md",
-    "MOLECULAR BIOLOGY/colloq/21. SOS, DDR, транслезионный синтез.md",
-    "MOLECULAR BIOLOGY/colloq/23. Репарация двунитевых разрывов.md",
-    "MOLECULAR BIOLOGY/colloq/16. Клеточный цикл.md",
-    "MOLECULAR BIOLOGY/colloq/14. Сигналинг. NOTCH.md",
-    "MOLECULAR BIOLOGY/colloq/15. Wnt и NF-kB.md",
-    "MOLECULAR BIOLOGY/colloq/5. Вторичная структура.md",
-    "MOLECULAR BIOLOGY/colloq/7. Топология ДНК.md",
-    "MOLECULAR BIOLOGY/colloq/6. Неканоничные пары и структуры.md",
-    "MOLECULAR BIOLOGY/colloq/3. Первичная структура.md",
-    "MOLECULAR BIOLOGY/colloq/20. Эксцизионная репарация BER и NER.md",
-    "Untitled.md",
-    "staff-only/рics/Pasted image 20261115092122.png",
-    "staff-only/рics/Pasted image 20261115092103.png",
-    "MOLECULAR BIOLOGY/colloq/TOTAL LIST.md",
-    "MOLECULAR BIOLOGY/colloq/12. Геном прокариот.md",
-    "MOLECULAR BIOLOGY/colloq/10. Инициация репликации прокариот.md",
+    "NEUROBIOLOGY/Органоиды/ЭПР.md",
+    "NEUROBIOLOGY/Органоиды/Митохондрии.md",
+    "NEUROBIOLOGY/Органоиды/V Микротрубочки.md",
+    "NEUROBIOLOGY/Органоиды/VVV Промежуточные филаменты.md",
+    "GENETICS/Labs/1. Дрозофила как объект генетики.md",
+    "GENETICS/Labs/2. Питательные среды для культивирования дрозофил.md",
+    "GENETICS/Labs/3. Основы статистики.md",
+    "GENETICS/Labs/4. Морфологические мутации у дрозофилы.md",
+    "GENETICS/Labs/5. Мутации поведения и гомеозисные мутации.md",
+    "staff-only/еvents/25.11.2026.md",
+    "BIOPHYSICS/21. Электромагнитное излучение.md",
+    "BIOPHYSICS/9. Пригожин.md",
+    "BIOPHYSICS/10. Соотношения Онзагера.md",
+    "BIOPHYSICS/6. Расчет свободной энергии в биосистемах.md",
+    "BIOPHYSICS/5. Функции Гиббса и Гельмгольца.md",
+    "staff-only/tasks/Отчет_биофиз_2nd.md",
+    "MOLECULAR BIOLOGY/! Элонгация и терминация транскрипции прокариот.md",
+    "MOLECULAR BIOLOGY/! Инициация транскрипции прокариот.md",
     "Lab6.md",
-    "MOLECULAR BIOLOGY/colloq/13. Геном эукариот.md",
-    "MOLECULAR BIOLOGY/colloq/9. Принципы репликации прокариот.md",
-    "Lab5.md",
-    "staff-only/рics/tau.jpg",
-    "staff-only/рics/spar.jpg",
-    "staff-only/рics/sin.jpg",
-    "staff-only/рics/Pasted image 20261107083040.png",
-    "staff-only/рics/nuke.jpg",
-    "staff-only/рics/IMG_20261107_155940.jpg",
-    "staff-only/рics/endo.jpg",
-    "staff-only/рics/desrib.jpg",
+    "Lab7.md",
+    "staff-only/еvents/17.12.2026.md",
+    "MOLECULAR BIOLOGY/planned-mb-2.md",
+    "MOLECULAR BIOLOGY/Каскад Wnt.md",
+    "staff-only/рics/WitchHead_Czerski_3000.jpg",
+    "staff-only/рics/WitchHead_Czerski_3000 (1).jpg",
+    "staff-only/рics/Pasted image 20261122130958.png",
+    "staff-only/рics/Pasted image 20261122092003.png",
+    "staff-only/рics/Pasted image 20261122085033.png",
+    "staff-only/рics/Pasted image 20261122083023.png",
+    "staff-only/рics/Pasted image 20261122082941.png",
+    "staff-only/рics/Pasted image 20261122082732.png",
+    "staff-only/рics/Pasted image 20261122081407.png",
+    "staff-only/рics/Pasted image 20261122081352.png",
+    "PLANT PHYSIOLOGY/colloq1",
+    "Lab6.docx",
+    "Lab5.docx",
+    "Lab4.docx",
+    "Lab3.docx",
     "MOLECULAR BIOLOGY/colloq/11. Репликация прокариот",
     "MOLECULAR BIOLOGY/colloq",
     "NEUROBIOLOGY/todo_mnb"
