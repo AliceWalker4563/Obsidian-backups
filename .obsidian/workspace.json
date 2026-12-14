@@ -8,22 +8,22 @@
         "type": "tabs",
         "children": [
           {
-            "id": "1526b89912325674",
+            "id": "03489bc340ba0cef",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "NEUROBIOLOGY/Органоиды/V Микротрубочки.md",
-                "mode": "preview",
+                "file": "PLANT PHYSIOLOGY/Elements/-TOTAL TABLE-.md",
+                "mode": "source",
                 "source": false,
                 "backlinks": false
               },
               "icon": "lucide-file",
-              "title": "V Микротрубочки"
+              "title": "-TOTAL TABLE-"
             }
           },
           {
-            "id": "072b34ee58c15f77",
+            "id": "324c1d0c88783608",
             "type": "leaf",
             "state": {
               "type": "markdown",
@@ -36,8 +36,39 @@
               "icon": "lucide-file",
               "title": "homepage"
             }
+          },
+          {
+            "id": "28a78b8841cf7d19",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "PLANT PHYSIOLOGY/Elements/---Са---.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": false
+              },
+              "icon": "lucide-file",
+              "title": "---Са---"
+            }
+          },
+          {
+            "id": "8cf1c013048986b4",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "MOLECULAR BIOLOGY/4. Регуляция транскрипции прокариот.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": false
+              },
+              "icon": "lucide-file",
+              "title": "4. Регуляция транскрипции прокариот"
+            }
           }
-        ]
+        ],
+        "currentTab": 3
       }
     ],
     "direction": "vertical"
@@ -202,53 +233,53 @@
       "widgets:Add widget": false
     }
   },
-  "active": "1526b89912325674",
+  "active": "87d095ba66671a80",
   "lastOpenFiles": [
-    "NEUROBIOLOGY/Органоиды/ЭПР.md",
-    "NEUROBIOLOGY/Органоиды/Аппарат Гольджи.md",
-    "staff-only/еvents/07.12.2026.md",
-    "Untitled.md",
-    "NEUROBIOLOGY/Органоиды/!!!!Митохондрии.md",
-    "staff-only/pages/homepage.md",
-    "staff-only/еvents/04.12.2026.md",
-    "NEUROBIOLOGY/Органоиды/V Микрофиламенты.md",
+    "staff-only/pages/pic.md",
+    "staff-only/ARCHIVED/MICROBIOLOGY/Капсула бактерий.md",
+    "MICROBIOLOGY/Среда Эндо.md",
+    "staff-only/ARCHIVED/MICROBIOLOGY/Practice-topics-1-semester.md",
+    "MICROBIOLOGY/Строение клеточной стенки бактерий.md",
+    "MICROBIOLOGY/Стерилизация и дезинфекция.md",
+    "MICROBIOLOGY/Санитарно-показательные микроорганизмы.md",
+    "MICROBIOLOGY/Питательные среды.md",
+    "MICROBIOLOGY/Морфологическая классификация бактерий.md",
+    "MICROBIOLOGY/Микрофлора почвы.md",
+    "MICROBIOLOGY/Нормальная микробиота ротовой полости.md",
+    "MICROBIOLOGY/Микробиота организма человека.md",
+    "MICROBIOLOGY/Методы выделения чистых культур.md",
     "MICROBIOLOGY/Культуральные свойства микроорганизмов.md",
+    "staff-only/pages/homepage.md",
     "MICROBIOLOGY/Классификация бактерий.md",
     "MICROBIOLOGY/Антибиотики.md",
     "MICROBIOLOGY/planned-mcrb.md",
-    "MICROBIOLOGY/Капсула бактерий.md",
-    "MICROBIOLOGY/Среда Эндо.md",
-    "NEUROBIOLOGY/Органоиды/V Микротрубочки.md",
+    "LabX.md",
+    "PLANT PHYSIOLOGY/Elements/-TOTAL TABLE-.md",
+    "PLANT PHYSIOLOGY/Elements/---Са---.md",
+    "PLANT PHYSIOLOGY/Elements/---K---.md",
+    "PLANT PHYSIOLOGY/Elements/---N---.md",
+    "PLANT PHYSIOLOGY/Elements/---Р---.md",
+    "PLANT PHYSIOLOGY/Elements/!Elements-plan!.md",
+    "MOLECULAR BIOLOGY/4. Регуляция транскрипции прокариот.md",
+    "staff-only/рics/Pasted image 20261213104854.png",
+    "staff-only/рics/Pasted image 20261213104838.png",
+    "staff-only/рics/Pasted image 20261212142651.png",
+    "staff-only/рics/Pasted image 20261212142611.png",
+    "staff-only/рics/Pasted image 20261212142605.png",
+    "staff-only/рics/Pasted image 20261212140535.png",
+    "staff-only/рics/Pasted image 20261212084509.png",
+    "MOLECULAR BIOLOGY/Replication+Basics",
+    "PLANT PHYSIOLOGY/Water",
+    "PLANT PHYSIOLOGY/Elements",
     "staff-only/рics/Pasted image 20261202172809.png",
     "staff-only/рics/Pasted image 20261202172729.png",
-    "NEUROBIOLOGY/Органоиды/Лизосомы.md",
-    "staff-only/еvents/17.12.2026.md",
-    "staff-only/еvents/23.12.2026.md",
-    "staff-only/еvents/25.12.2026.md",
-    "staff-only/еvents/26.12.2026.md",
-    "staff-only/еvents/21.12.2026.md",
-    "NEUROBIOLOGY/Органоиды/core concepts 2.md",
-    "NEUROBIOLOGY/Органоиды/Промежуточные филаменты.md",
-    "staff-only/еvents/11.12.2026.md",
-    "Lab 8.md",
-    "Bacillum.md",
     "staff-only/рics/Pasted image 20261128151758.png",
-    "staff-only/рics/Pasted image 20261128112953.png",
-    "staff-only/рics/Pasted image 20261128112835.png",
-    "staff-only/рics/Pasted image 20261128111142.png",
-    "staff-only/рics/photo_5193066428595117935_y.jpg",
     "Lab7.docx",
-    "staff-only/рics/Pasted image 20261122130958.png",
-    "staff-only/рics/Pasted image 20261122092003.png",
-    "staff-only/рics/Pasted image 20261122085033.png",
     "Lab6.docx",
     "Lab5.docx",
     "Lab4.docx",
     "Lab3.docx",
     "Lab2.docx",
-    "Lab1.docx",
-    "NEUROBIOLOGY/Мембрана, каналы",
-    "MOLECULAR BIOLOGY/Репликация прокариот",
-    "MOLECULAR BIOLOGY/colloq"
+    "Lab1.docx"
   ]
 }
